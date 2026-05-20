@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="KalkulatorIleDniZyjesz.MainPage">
+
+    <VerticalStackLayout
+        Padding="30"
+        Spacing="20">
+
+        <Label
+            Text="Kalkulator - Ile dni żyjesz?"
+            FontSize="28"
+            HorizontalOptions="Center"/>
+
+        <Label
+            Text="Wybierz datę urodzenia:"
+            FontSize="18"/>
+
+        <DatePicker
+            x:Name="dataPicker"/>
+
+        <Button
+            Text="Oblicz"
+            Clicked="OnObliczClicked"/>
+
+        <Label
+            x:Name="wynikLabel"
+            FontSize="22"
+            TextColor="Blue"
+            HorizontalOptions="Center"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
